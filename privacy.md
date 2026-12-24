@@ -2,7 +2,7 @@
 
 **Effective Date:** December 24, 2026
 
-[Developer/Company Name] ("we," "our," or "us") built **Chinese Chess P2P** as a free peer-to-peer board game application. This Privacy Policy explains how information is collected, used, and shared when you use our mobile application.
+Minic corporation ("we," "our," or "us") built **Chinese Chess P2P** as a free peer-to-peer board game application. This Privacy Policy explains how information is collected, used, and shared when you use our mobile application.
 
 ## 1. Information We Collect and Process
 
